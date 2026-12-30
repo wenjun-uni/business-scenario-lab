@@ -2,7 +2,7 @@
 
 ![Business Scenario Lab](showcase/cover.svg)
 
-[简体中文](README.md) · [Architecture & roadmap · 中文](DEVELOPMENT.md) · [Checks](https://github.com/wenjun-uni/business-scenario-lab/actions/workflows/checks.yml) · **[Try it online](https://wenjun-uni.github.io/wenjun-uni/demo/business-scenario-lab/)** · [Releases](https://github.com/wenjun-uni/business-scenario-lab/releases)
+[简体中文](README.md) · [Architecture & roadmap · 中文](DEVELOPMENT.md) · [Checks](https://github.com/wenjun-uni/business-scenario-lab/actions/workflows/checks.yml) · **[Try it online](https://wenjun-uni-projects.wenjunzeng.chatgpt.site/demo/business-scenario-lab/)** · [Releases](https://github.com/wenjun-uni/business-scenario-lab/releases)
 
 Compare four fictional business cases with a shared calculation. Adjust costs, margins, headcount, staffing costs, the earnings multiple and the ownership share. The exercise shows how each assumption changes the result.
 

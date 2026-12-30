@@ -2,7 +2,7 @@
 
 ![Business Scenario Lab](showcase/cover.svg)
 
-[English](README.en.md) · [架构、开发与路线图](DEVELOPMENT.md) · [自动测试](https://github.com/wenjun-uni/business-scenario-lab/actions/workflows/checks.yml) · **[在线演示](https://wenjun-uni.github.io/wenjun-uni/demo/business-scenario-lab/)** · [发布版本](https://github.com/wenjun-uni/business-scenario-lab/releases)
+[English](README.en.md) · [架构、开发与路线图](DEVELOPMENT.md) · [自动测试](https://github.com/wenjun-uni/business-scenario-lab/actions/workflows/checks.yml) · **[在线演示](https://wenjun-uni-projects.wenjunzeng.chatgpt.site/demo/business-scenario-lab/)** · [发布版本](https://github.com/wenjun-uni/business-scenario-lab/releases)
 
 用同一组公式比较亏损、保守、中性和乐观四种情景。页面展示营收、税后净利润、权益估算及假设变化的敏感性。所有金额均为虚构教学数据。
 
